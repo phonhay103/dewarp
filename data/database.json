@@ -9,8 +9,8 @@
       "authors": "",
       "summary": "The DFE model employs a fully convolutional network to estimate dense displacement flow fields, enabling accurate dewarping of document images and thus improving text recognition performance.",
       "date": "2021",
-      "stars": 196,
-      "forks": 40,
+      "stars": 198,
+      "forks": 38,
       "last_commit": "2022-12-04 13:05:41 UTC",
       "tags": [
         "Dataset",
@@ -27,7 +27,7 @@
       "authors": "",
       "summary": "DocTr introduces a transformer‑based architecture for geometric unwarping and illumination correction of document images, tackling typical issues in dewarped document processing.",
       "date": "2021",
-      "stars": 445,
+      "stars": 448,
       "forks": 59,
       "last_commit": "2026-07-10 00:32:34 UTC",
       "tags": [
@@ -75,7 +75,7 @@
       "authors": "",
       "summary": "DewarpNet introduces a stacked 3D‑2D regression network that predicts per‑pixel warp maps to restore scanned document geometry, enabling precise text extraction and downstream analysis.",
       "date": "2019",
-      "stars": 628,
+      "stars": 629,
       "forks": 106,
       "last_commit": "2024-11-10 18:31:01 UTC",
       "tags": [
@@ -107,7 +107,7 @@
       "authors": "",
       "summary": "DocUNet introduces a stacked U-Net architecture that restores warped document images to a flat, legible form, thereby improving OCR performance on scanned texts.",
       "date": "2018",
-      "stars": 128,
+      "stars": 127,
       "forks": 30,
       "last_commit": "2019-02-15 07:58:00 UTC",
       "tags": [
@@ -337,7 +337,7 @@
       "year": "2017",
       "authors": "taeho-kil",
       "summary": "The repository provides a method and implementation for dewarping scanned document images, correcting geometric distortions to produce flat, readable images suitable for downstream processing such as OCR.",
-      "stars": 434,
+      "stars": 435,
       "forks": 53,
       "last_commit": "2019-09-30 15:22:01 UTC",
       "tags": [
@@ -353,9 +353,9 @@
       "year": "2023",
       "authors": "ZZZHANG-jx",
       "summary": "Image dewarping corrects geometric distortions to produce rectified images.",
-      "stars": 405,
+      "stars": 423,
       "forks": 26,
-      "last_commit": "2026-09-17 07:50:48 UTC",
+      "last_commit": "2026-10-24 00:13:03 UTC",
       "tags": [
         "Uncategorized"
       ]
@@ -369,9 +369,9 @@
       "year": "2021",
       "authors": "lmmx",
       "summary": "The repository offers tools and models to dewarp scanned page images, correcting geometric distortions so that optical character recognition and document layout analysis can be performed more accurately.",
-      "stars": 247,
-      "forks": 25,
-      "last_commit": "2026-09-28 18:35:29 UTC",
+      "stars": 256,
+      "forks": 26,
+      "last_commit": "2026-11-23 18:31:51 UTC",
       "tags": [
         "Tool"
       ]
@@ -385,7 +385,7 @@
       "year": "2024",
       "authors": "jiangnanboy",
       "summary": "The work introduces a technique for dewarping document images, removing geometric distortions to enhance subsequent analysis and OCR performance.",
-      "stars": 143,
+      "stars": 147,
       "forks": 24,
       "last_commit": "2024-08-27 14:45:24 UTC",
       "tags": [
@@ -418,7 +418,7 @@
       "year": "2023",
       "authors": "FelixHertlein",
       "summary": "The repo offers an inverse 3D model that reconstructs flat, undistorted 2D images from distorted photos, enabling image dewarping through learned geometric inversion.",
-      "stars": 61,
+      "stars": 63,
       "forks": 4,
       "last_commit": "2024-02-07 16:14:43 UTC",
       "tags": [
@@ -434,7 +434,7 @@
       "year": "2024",
       "authors": "FelixHertlein",
       "summary": "A dewarping method is applied to scanned pages to correct distortions, enabling more accurate document matching and transcription.",
-      "stars": 55,
+      "stars": 56,
       "forks": 3,
       "last_commit": "2025-07-01 15:14:54 UTC",
       "tags": [
@@ -453,7 +453,7 @@
       "year": "2023",
       "authors": "irisXcoding",
       "summary": "The repository lacks a description or abstract, making it impossible to confirm its purpose; therefore, it cannot be assigned any of the provided tags, including 'Image Dewarping'.",
-      "stars": 32,
+      "stars": 33,
       "forks": 1,
       "last_commit": "2023-06-28 03:08:40 UTC",
       "tags": [
@@ -533,7 +533,7 @@
       "year": "2020",
       "authors": "ma-chengyuan",
       "summary": "I need the specific topic, title, and description/abstract of the item to provide relevant tags and a summary.",
-      "stars": 19,
+      "stars": 20,
       "forks": 1,
       "last_commit": "2023-01-05 06:40:10 UTC",
       "tags": [
@@ -549,9 +549,9 @@
       "year": "2023",
       "authors": "NatLee",
       "summary": "This repository provides code for correcting fisheye lens distortion, converting spherical warped images into planar views useful for surveillance and 3D reconstruction.",
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
-      "last_commit": "2023-05-07 13:59:13 UTC",
+      "last_commit": "2026-11-17 09:46:36 UTC",
       "tags": [
         "Dataset"
       ]
@@ -678,7 +678,7 @@
       "date": "2026-07-19",
       "year": "2026",
       "authors": "PINTO0309",
-      "stars": 6,
+      "stars": 14,
       "forks": 0,
       "last_commit": "2026-07-19 11:56:08 UTC",
       "tags": [
@@ -812,9 +812,9 @@
       "date": "2026-08-23",
       "year": "2026",
       "authors": "FarhanLodi",
-      "stars": 3,
-      "forks": 1,
-      "last_commit": "2026-09-04 03:34:28 UTC",
+      "stars": 9,
+      "forks": 2,
+      "last_commit": "2026-11-15 10:36:05 UTC",
       "tags": [
         "Dataset",
         "Method",

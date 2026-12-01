@@ -26,21 +26,21 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FelixHertlein/doc-matcher** (2024)
   - Code: https://github.com/FelixHertlein/doc-matcher
   - Tags: Dataset, Method, Survey, Tool
-  - Stars: 55 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
+  - Stars: 56 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
   - A dewarping method is applied to scanned pages to correct distortions, enabling more accurate document matching and transcription.
 
 - **DocTr - Document Image Transformer for Geometric Unwarping and Illumination Correction (2021)** (2021)
   - Paper: https://arxiv.org/abs/2110.12942
   - Code: https://github.com/fh2019ustc/doctr
   - Tags: Method, Dataset, Survey
-  - Stars: 445 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
+  - Stars: 448 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
   - DocTr introduces a transformer‑based architecture for geometric unwarping and illumination correction of document images, tackling typical issues in dewarped document processing.
 
 - **DFE (FCN Base) - Dewarping Document Image By Displacement Flow Estimation with Fully Convolutional Network (2021)** (2021)
   - Paper: https://arxiv.org/abs/2104.06815
   - Code: https://github.com/gwxie/Dewarping-Document-Image-By-Displacement-Flow-Estimation
   - Tags: Dataset, Survey, Method
-  - Stars: 196 | Forks: 40 | Last Commit: 2022-12-04 13:05:41 UTC
+  - Stars: 198 | Forks: 38 | Last Commit: 2022-12-04 13:05:41 UTC
   - The DFE model employs a fully convolutional network to estimate dense displacement flow fields, enabling accurate dewarping of document images and thus improving text recognition performance.
 
 - **yuhang2685/Fisheye-Dewarping** (2020)
@@ -65,7 +65,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FarhanLodi/EasyImageSharp** (2026)
   - Code: https://github.com/FarhanLodi/EasyImageSharp
   - Tags: Dataset, Method, Tool
-  - Stars: 3 | Forks: 1 | Last Commit: 2026-09-04 03:34:28 UTC
+  - Stars: 9 | Forks: 2 | Last Commit: 2026-11-15 10:36:05 UTC
   - EasyImageSharp is a fully managed .NET 2D imaging library featuring an optional ONNX add-on for super-resolution and image dewarping, alongside codecs, EXIF support, and document/OCR operators, all under MIT license with no native dependencies.
 
 - **TADoc: Robust Time-Aware Document Image Dewarping** (2025)
@@ -81,13 +81,13 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FelixHertlein/doc-matcher** (2024)
   - Code: https://github.com/FelixHertlein/doc-matcher
   - Tags: Dataset, Method, Survey, Tool
-  - Stars: 55 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
+  - Stars: 56 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
   - A dewarping method is applied to scanned pages to correct distortions, enabling more accurate document matching and transcription.
 
 - **jiangnanboy/Doc-Image-Tool** (2024)
   - Code: https://github.com/jiangnanboy/Doc-Image-Tool
   - Tags: Dataset, Method
-  - Stars: 143 | Forks: 24 | Last Commit: 2024-08-27 14:45:24 UTC
+  - Stars: 147 | Forks: 24 | Last Commit: 2024-08-27 14:45:24 UTC
   - The work introduces a technique for dewarping document images, removing geometric distortions to enhance subsequent analysis and OCR performance.
 
 - **MataDoc: Margin and Text Aware Document Dewarping for Arbitrary Boundary** (2023)
@@ -105,14 +105,14 @@ This repository is automatically updated monthly with the latest papers and repo
   - Paper: https://arxiv.org/abs/2110.12942
   - Code: https://github.com/fh2019ustc/doctr
   - Tags: Method, Dataset, Survey
-  - Stars: 445 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
+  - Stars: 448 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
   - DocTr introduces a transformer‑based architecture for geometric unwarping and illumination correction of document images, tackling typical issues in dewarped document processing.
 
 - **DFE (FCN Base) - Dewarping Document Image By Displacement Flow Estimation with Fully Convolutional Network (2021)** (2021)
   - Paper: https://arxiv.org/abs/2104.06815
   - Code: https://github.com/gwxie/Dewarping-Document-Image-By-Displacement-Flow-Estimation
   - Tags: Dataset, Survey, Method
-  - Stars: 196 | Forks: 40 | Last Commit: 2022-12-04 13:05:41 UTC
+  - Stars: 198 | Forks: 38 | Last Commit: 2022-12-04 13:05:41 UTC
   - The DFE model employs a fully convolutional network to estimate dense displacement flow fields, enabling accurate dewarping of document images and thus improving text recognition performance.
 
 - **gitgamut/image_dewarping_project** (2020)
@@ -149,7 +149,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FarhanLodi/EasyImageSharp** (2026)
   - Code: https://github.com/FarhanLodi/EasyImageSharp
   - Tags: Dataset, Method, Tool
-  - Stars: 3 | Forks: 1 | Last Commit: 2026-09-04 03:34:28 UTC
+  - Stars: 9 | Forks: 2 | Last Commit: 2026-11-15 10:36:05 UTC
   - EasyImageSharp is a fully managed .NET 2D imaging library featuring an optional ONNX add-on for super-resolution and image dewarping, alongside codecs, EXIF support, and document/OCR operators, all under MIT license with no native dependencies.
 
 - **zz1231me/scan** (2026)
@@ -161,7 +161,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **PINTO0309/doc-dewarping** (2026)
   - Code: https://github.com/PINTO0309/doc-dewarping
   - Tags: Dataset
-  - Stars: 6 | Forks: 0 | Last Commit: 2026-07-19 11:56:08 UTC
+  - Stars: 14 | Forks: 0 | Last Commit: 2026-07-19 11:56:08 UTC
   - A sample dataset description for image analysis tasks.
 
 - **bsiku3622/image-scanning-pipeline** (2026)
@@ -199,13 +199,13 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FelixHertlein/doc-matcher** (2024)
   - Code: https://github.com/FelixHertlein/doc-matcher
   - Tags: Dataset, Method, Survey, Tool
-  - Stars: 55 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
+  - Stars: 56 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
   - A dewarping method is applied to scanned pages to correct distortions, enabling more accurate document matching and transcription.
 
 - **jiangnanboy/Doc-Image-Tool** (2024)
   - Code: https://github.com/jiangnanboy/Doc-Image-Tool
   - Tags: Dataset, Method
-  - Stars: 143 | Forks: 24 | Last Commit: 2024-08-27 14:45:24 UTC
+  - Stars: 147 | Forks: 24 | Last Commit: 2024-08-27 14:45:24 UTC
   - The work introduces a technique for dewarping document images, removing geometric distortions to enhance subsequent analysis and OCR performance.
 
 - **hanquansanren/DIRD** (2024)
@@ -222,7 +222,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FelixHertlein/inv3d-model** (2023)
   - Code: https://github.com/FelixHertlein/inv3d-model
   - Tags: Dataset
-  - Stars: 61 | Forks: 4 | Last Commit: 2024-02-07 16:14:43 UTC
+  - Stars: 63 | Forks: 4 | Last Commit: 2024-02-07 16:14:43 UTC
   - The repo offers an inverse 3D model that reconstructs flat, undistorted 2D images from distorted photos, enabling image dewarping through learned geometric inversion.
 
 - **MataDoc: Margin and Text Aware Document Dewarping for Arbitrary Boundary** (2023)
@@ -233,7 +233,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **NatLee/fisheye-warping** (2023)
   - Code: https://github.com/NatLee/fisheye-warping
   - Tags: Dataset
-  - Stars: 16 | Forks: 1 | Last Commit: 2023-05-07 13:59:13 UTC
+  - Stars: 17 | Forks: 1 | Last Commit: 2026-11-17 09:46:36 UTC
   - This repository provides code for correcting fisheye lens distortion, converting spherical warped images into planar views useful for surveillance and 3D reconstruction.
 
 - **xiaomore/Document-Image-Dewarping** (2023)
@@ -280,14 +280,14 @@ This repository is automatically updated monthly with the latest papers and repo
   - Paper: https://arxiv.org/abs/2110.12942
   - Code: https://github.com/fh2019ustc/doctr
   - Tags: Method, Dataset, Survey
-  - Stars: 445 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
+  - Stars: 448 | Forks: 59 | Last Commit: 2026-07-10 00:32:34 UTC
   - DocTr introduces a transformer‑based architecture for geometric unwarping and illumination correction of document images, tackling typical issues in dewarped document processing.
 
 - **DFE (FCN Base) - Dewarping Document Image By Displacement Flow Estimation with Fully Convolutional Network (2021)** (2021)
   - Paper: https://arxiv.org/abs/2104.06815
   - Code: https://github.com/gwxie/Dewarping-Document-Image-By-Displacement-Flow-Estimation
   - Tags: Dataset, Survey, Method
-  - Stars: 196 | Forks: 40 | Last Commit: 2022-12-04 13:05:41 UTC
+  - Stars: 198 | Forks: 38 | Last Commit: 2022-12-04 13:05:41 UTC
   - The DFE model employs a fully convolutional network to estimate dense displacement flow fields, enabling accurate dewarping of document images and thus improving text recognition performance.
 
 - **xtile/py-fisheye-dewarp** (2020)
@@ -342,7 +342,7 @@ This repository is automatically updated monthly with the latest papers and repo
   - Paper: https://www3.cs.stonybrook.edu/~cvl/projects/dewarpnet/storage/paper.pdf
   - Code: https://github.com/cvlab-stonybrook/DewarpNet
   - Tags: Dataset
-  - Stars: 628 | Forks: 106 | Last Commit: 2024-11-10 18:31:01 UTC
+  - Stars: 629 | Forks: 106 | Last Commit: 2024-11-10 18:31:01 UTC
   - DewarpNet introduces a stacked 3D‑2D regression network that predicts per‑pixel warp maps to restore scanned document geometry, enabling precise text extraction and downstream analysis.
 
 - **Docuwarp (2019)** (2019)
@@ -378,7 +378,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **taeho-kil/Document-Image-Dewarping** (2017)
   - Code: https://github.com/taeho-kil/Document-Image-Dewarping
   - Tags: Dataset
-  - Stars: 434 | Forks: 53 | Last Commit: 2019-09-30 15:22:01 UTC
+  - Stars: 435 | Forks: 53 | Last Commit: 2019-09-30 15:22:01 UTC
   - The repository provides a method and implementation for dewarping scanned document images, correcting geometric distortions to produce flat, readable images suitable for downstream processing such as OCR.
 
 - **Robust Document Image Dewarping Method Using Text-Lines and Line Segments (2017)** (2017)
@@ -415,7 +415,7 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FarhanLodi/EasyImageSharp** (2026)
   - Code: https://github.com/FarhanLodi/EasyImageSharp
   - Tags: Dataset, Method, Tool
-  - Stars: 3 | Forks: 1 | Last Commit: 2026-09-04 03:34:28 UTC
+  - Stars: 9 | Forks: 2 | Last Commit: 2026-11-15 10:36:05 UTC
   - EasyImageSharp is a fully managed .NET 2D imaging library featuring an optional ONNX add-on for super-resolution and image dewarping, alongside codecs, EXIF support, and document/OCR operators, all under MIT license with no native dependencies.
 
 - **TADoc: Robust Time-Aware Document Image Dewarping** (2025)
@@ -431,13 +431,13 @@ This repository is automatically updated monthly with the latest papers and repo
 - **FelixHertlein/doc-matcher** (2024)
   - Code: https://github.com/FelixHertlein/doc-matcher
   - Tags: Dataset, Method, Survey, Tool
-  - Stars: 55 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
+  - Stars: 56 | Forks: 3 | Last Commit: 2025-07-01 15:14:54 UTC
   - A dewarping method is applied to scanned pages to correct distortions, enabling more accurate document matching and transcription.
 
 - **lmmx/page-dewarp** (2021)
   - Code: https://github.com/lmmx/page-dewarp
   - Tags: Tool
-  - Stars: 247 | Forks: 25 | Last Commit: 2026-09-28 18:35:29 UTC
+  - Stars: 256 | Forks: 26 | Last Commit: 2026-11-23 18:31:51 UTC
   - The repository offers tools and models to dewarp scanned page images, correcting geometric distortions so that optical character recognition and document layout analysis can be performed more accurately.
 
 - **gitgamut/image_dewarping_project** (2020)
@@ -456,13 +456,13 @@ This repository is automatically updated monthly with the latest papers and repo
 - **ZZZHANG-jx/Recommendations-Document-Image-Processing** (2023)
   - Code: https://github.com/ZZZHANG-jx/Recommendations-Document-Image-Processing
   - Tags: Uncategorized
-  - Stars: 405 | Forks: 26 | Last Commit: 2026-09-17 07:50:48 UTC
+  - Stars: 423 | Forks: 26 | Last Commit: 2026-10-24 00:13:03 UTC
   - Image dewarping corrects geometric distortions to produce rectified images.
 
 - **irisXcoding/DocReal** (2023)
   - Code: https://github.com/irisXcoding/DocReal
   - Tags: Uncategorized
-  - Stars: 32 | Forks: 1 | Last Commit: 2023-06-28 03:08:40 UTC
+  - Stars: 33 | Forks: 1 | Last Commit: 2023-06-28 03:08:40 UTC
   - The repository lacks a description or abstract, making it impossible to confirm its purpose; therefore, it cannot be assigned any of the provided tags, including 'Image Dewarping'.
 
 - **Revisiting Document Image Dewarping by Grid Regularization** (2022)
@@ -473,14 +473,14 @@ This repository is automatically updated monthly with the latest papers and repo
 - **ma-chengyuan/page-dewarp-web** (2020)
   - Code: https://github.com/ma-chengyuan/page-dewarp-web
   - Tags: Uncategorized
-  - Stars: 19 | Forks: 1 | Last Commit: 2023-01-05 06:40:10 UTC
+  - Stars: 20 | Forks: 1 | Last Commit: 2023-01-05 06:40:10 UTC
   - I need the specific topic, title, and description/abstract of the item to provide relevant tags and a summary.
 
 - **DocUNet: Document Image Unwarping via a Stacked U-Net (2018)** (2018)
   - Paper: https://openaccess.thecvf.com/content_cvpr_2018/papers/Ma_DocUNet_Document_Image_CVPR_2018_paper.pdf
   - Code: https://github.com/teresasun/docUnet.pytorch
   - Tags: Uncategorized
-  - Stars: 128 | Forks: 30 | Last Commit: 2019-02-15 07:58:00 UTC
+  - Stars: 127 | Forks: 30 | Last Commit: 2019-02-15 07:58:00 UTC
   - DocUNet introduces a stacked U-Net architecture that restores warped document images to a flat, legible form, thereby improving OCR performance on scanned texts.
 
 ---
